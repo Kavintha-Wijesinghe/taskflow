@@ -1,4 +1,21 @@
-# TaskFlow — Project and Team Task Management Platform
+# TaskFlow | Project & Team Management Platform
+
+**Engineering portfolio | Full-stack business applications, role-based workflows and relational data modeling.**
+
+## Project at a glance
+
+```mermaid
+flowchart LR
+    A["Next.js frontend"] --> B["Express API and role checks"] --> C["PostgreSQL database"]
+```
+
+*High-level workflow derived from the project documentation, not a runtime trace.*
+
+## Scope and validation
+
+Internship assignment. Existing tests and CI are documented but were not rerun during this update. Demo accounts are for local use only. Existing implementation and setup notes are retained below. No new performance measurements are claimed.
+
+---
 
 TaskFlow is a full-stack web application for managing projects, project teams, tasks, progress, and user access. It was developed as a full-stack internship assignment using Next.js, Node.js, Express, TypeScript, PostgreSQL, Docker, and GitHub Actions.
 
